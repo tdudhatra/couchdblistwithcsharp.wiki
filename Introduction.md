@@ -6,7 +6,7 @@ Now we can get the list of database using C# http request, when we run the proje
 
 ![output](http://codingsharp.com/wp-content/uploads/2019/07/output.png)
 
-If you need full description there please refer my full article[here](http://codingsharp.com/2019/07/11/get-list-of-database-from-couch-using-c-code/).
+If you need full description there please refer my full article [here](http://codingsharp.com/2019/07/11/get-list-of-database-from-couch-using-c-code/).
 
 Fill free to share your view as comment.
 We will see the other sample C# code for couch operation in next chapter.
